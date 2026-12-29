@@ -1,0 +1,16 @@
+Real Armor Physics: third-party assets
+All 3D models are original, made for this game (sources in /models).
+
+TEXTURES AND SKY (CC0, polyhaven.com)
+  brown_mud_03, brown_mud_leaves_01, green_metal_rust, metal_plate, rusty_metal_02
+  missile_launch_facility_02 (HDRI)
+
+SOUND RECORDINGS (edited: trimmed, mixed to mono, level matched)
+  OpenGameArt.org, CC0: Cannon fire, Cannon hit, Cannon hit cannon, Chunky explosion,
+    Muffled distant explosion (Nenad Simic), Metal impact sounds, 75 CC0 breaking / falling / hit sfx,
+    Fireplace sound loop
+  Naval Battle Sound Set by qubodup, CC0
+  Wikimedia Commons, public domain: Explosion-LS100155, Explosions-LS100150, -LS100152, -LS100155, Explosion_10
+
+SOFTWARE
+  three.js (MIT), Rapier (Apache 2.0), Barlow Condensed (OFL)
